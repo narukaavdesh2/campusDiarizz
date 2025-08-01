@@ -12,7 +12,7 @@ export default function AllProfiles() {
     if (filters.branch) query.append("branch", filters.branch);
 
     try {
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/filter/profiles?${query.toString()}`);
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/filter/profiles?${query.toString()}`);
       const data = await res.json();
       setUsers(data);
     } catch (err) {

@@ -22,7 +22,7 @@ console.log('Allowed CORS origin:', process.env.CLIENT_ORIGIN);
 app.use(express.json());
 app.use(cookieParser());
 app.use(cors({
-  origin: process.env.CLIENT_ORIGIN, // ✅ allow local frontend
+  origin: "https://campusdiarizz-2.onrender.com", // ✅ allow local frontend
   credentials: true,               // ✅ allow cookies/session if needed
 }));
 

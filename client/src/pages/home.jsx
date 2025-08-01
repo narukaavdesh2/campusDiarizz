@@ -13,7 +13,7 @@ export default function HomePage() {
     if (filters.category) query.append("category", filters.category);
 
     try {
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/filter/post?${query.toString()}`);
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/filter/post?${query.toString()}`);
       const data = await res.json();
       if(Array.isArray(data)) {
         console.log("Unexpected data format:", data);

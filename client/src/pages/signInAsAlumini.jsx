@@ -23,8 +23,8 @@ export default function signInAsAlumini() {
     e.preventDefault();
     try {
       dispatch(signInStart());
-      console.log('Sending sign-in request to:', `${import.meta.env.VITE_API_BASE_URL}/api/auth/signin`);
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/auth/signin`, {
+      console.log('Sending sign-in request to:', `https://campusdiarizz-2.onrender.com/api/auth/signin`);
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/auth/signin`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

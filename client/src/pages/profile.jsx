@@ -72,7 +72,7 @@ export default function Profile() {
     e.preventDefault();
     try {
       dispatch(updateUserStart());
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/user/update/${currentUser._id}`, {
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/user/update/${currentUser._id}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -111,7 +111,7 @@ export default function Profile() {
   const handleDeleteUser = async () => {
     try {
       dispatch(deleteUserStart());
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/user/delete/${currentUser._id}`, {
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/user/delete/${currentUser._id}`, {
         method: "DELETE",
         credentials: 'include',
       });
@@ -132,7 +132,7 @@ export default function Profile() {
   const handleFetchPosts = async () => {
     try {
       setShowPostsError(false);
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/post/user/${currentUser._id}`);
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/post/user/${currentUser._id}`);
       const data = await res.json();
       if (data.success === false) {
         setShowPostsError(true);
@@ -148,7 +148,7 @@ export default function Profile() {
     try {
       if (!newPostContent.trim() || !newPostCategory) return;
       
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/post/create/${currentUser._id}`, {
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/post/create/${currentUser._id}`, {
         method: "POST",
         credentials: 'include',
         headers:{
@@ -176,7 +176,7 @@ export default function Profile() {
 
   const handleDeletePost = async (postId) => {
     try {
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/post/delete/${postId}`, {
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/post/delete/${postId}`, {
         method: "DELETE",
         credentials: 'include',
       });

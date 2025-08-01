@@ -36,7 +36,7 @@ export default function signUpAsAlumini() {
 
       console.log("Selected file:", file);
 
-      const res = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/auth/signup`, {
+      const res = await fetch(`https://campusdiarizz-2.onrender.com/api/auth/signup`, {
         method: 'POST',
         body: formDataToSend,
       });

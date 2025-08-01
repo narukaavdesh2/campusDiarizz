@@ -16,7 +16,7 @@ export default function FilterSidebar({ onFilterApply, showCategory = true }) {
   const [selectedCategory, setSelectedCategory] = useState("");
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_BASE_URL}/api/filter/unique-passout-years`)
+    fetch(`https://campusdiarizz-2.onrender.com/api/filter/unique-passout-years`)
       .then((res) => res.json())
       .then((data) => {
         console.log("Years fetched from API:", data);
@@ -27,7 +27,7 @@ export default function FilterSidebar({ onFilterApply, showCategory = true }) {
         setYears([]);
       });
 
-    fetch(`${import.meta.env.VITE_API_BASE_URL}/api/filter/unique-branches`)
+    fetch(`https://campusdiarizz-2.onrender.com/api/filter/unique-branches`)
       .then((res) => res.json())
       .then((data) => {
         console.log("Branches fetched from API:", data);
